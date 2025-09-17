@@ -1,0 +1,14 @@
+# Usuário 101
+HSET user:perfil:101 nome "João Silva" idade 28 cidade "São Paulo"
+SADD user:seguindo:101 102 103
+ZADD user:ranking:101 1 "O Poderoso Chefão" 2 "Inception" 3 "Interstellar"
+
+# Usuário 102
+HSET user:perfil:102 nome "Maria Oliveira" idade 32 cidade "Rio de Janeiro"
+SADD user:seguindo:102 101 104
+ZADD user:ranking:102 1 "Matrix" 2 "The Dark Knight" 3 "Pulp Fiction"
+
+# Usuário 103
+HSET user:perfil:103 nome "Carlos Mendes" idade 25 cidade "Brasília"
+SADD user:seguindo:103 101
+ZADD user:ranking:103 1 "Titanic" 2 "Avengers: Endgame" 3 "Dune"
